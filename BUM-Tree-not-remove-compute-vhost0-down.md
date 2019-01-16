@@ -14,6 +14,7 @@ default-domain:jlu:vn-left:vn-left.ermvpn.0: 6 destinations, 6 routes (5 primary
     [XMPP|comp46] age: 18:21:16.366089, localpref: 100, nh: 172.18.41.46, encap: ['gre', 'udp'], label: 0, AS path: None
 ```
 
+
 Thought the problem in the field RDM3 testbed is some kind design issue.  As I remember the vr-agent is still active at the time before restart the vr-agent on the compute 172.29.5.151 there?
 Thought there is chance the XMPP connections bw compute 172.29.5.151 and control nodes could be not above vhost0 and bond0 there?  But be above br-mesh0 or some other NICs?
 
@@ -129,6 +130,7 @@ supervisor-vrouter:           active
 contrail-vrouter-agent        initializing (XMPP:control-node:172.18.41.41, XMPP:control-node:172.18.41.42, XMPP:dns-server:172.18.41.42, XMPP:dns-server:172.18.41.43, Collector, Discovery:Collector, Discovery:dns-server, Discovery:xmpp-server connection down)pid 2179, uptime 2 days, 22:57:30      
 contrail-vrouter-nodemgr      active              pid 2178, uptime 2 days, 22:57:30      
 ```
+
 **note comp46 being removed in vn-left.ermvpn.0, hence comp46 will be removed from the BUM tree**
 ```
 root@cont41:/var/log/contrail# ist ctr route show -t default-domain:jlu:vn-left:vn-left.ermvpn.0
@@ -158,6 +160,7 @@ root@cont41:/var/log/contrail# ist ctr mcast -t vn-left table
 | default-domain:jlu:vn-left:vn-left.ermvpn.0 | 1           | false   | n/a        |
 +---------------------------------------------+-------------+---------+------------+
 ```
+
 **note comp46 removed out from the BUM tree.  Now only comp44 and comp45 in the BUM tree**
 ```
 root@cont41:/var/log/contrail# ist ctr mcast -t default-domain:jlu:vn-left:vn-left.ermvpn.0 tree
@@ -184,6 +187,7 @@ root@cont41:/var/log/contrail# ist ctr mcast -t default-domain:jlu:vn-left:vn-le
 |                 |         |                            |           label: 4639           |
 +-----------------+---------+----------------------------+---------------------------------+
 ```
+
 
 **Following capture is before the comp46 vhost0 down**
 ```
