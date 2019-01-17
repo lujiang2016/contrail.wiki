@@ -9,11 +9,13 @@ root@aio69:/usr/share/contrail-utils# ls -alF *.lua
 ```
 
 For example, when the data plane packets are BUM traffic (destination MAC address is broadcast/multicast or not in bridge table).
+
 MPLS over UDP layer2 BUM (ex. ARP)
 Format
 ```
 'Ether/IP/UDP(dport=0x19eb|c8xx)/MPLS/CW/IP/UDP(dport=0x12b5)/VxLan/Ether/Payload'
 ```
+
 MPLS over UDP layer2 BUM (ex. ARP)
 Format
 ```
