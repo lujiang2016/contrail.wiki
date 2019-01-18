@@ -16,7 +16,7 @@ Format
 'Ether/IP/UDP(dport=0x19eb|c8xx)/MPLS/CW/IP/UDP(dport=0x12b5)/VxLan/Ether/Payload'
 ```
 
-MPLS over UDP layer2 BUM (ex. ARP)
+MPLS over GRE layer2 BUM (ex. ARP)
 Format
 ```
 'Ether/IP/GRE(proto=0x8847)/MPLS/CW/IP/UDP(dport=0x12b5)/VxLan/Ether/Payload'
